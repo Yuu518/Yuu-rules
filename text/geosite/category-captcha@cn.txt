@@ -1,0 +1,3 @@
+domain:challenges.cloudflare-cn.com
+domain:recaptcha-cn.net
+domain:recaptcha.net
