@@ -1,0 +1,2 @@
+domain:clickstream.sberbank.ru
+domain:paypalbeacon.com

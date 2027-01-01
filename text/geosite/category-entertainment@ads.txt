@@ -1,0 +1,10 @@
+full:adeventtracker.spotify.com
+full:adstudio-assets.scdn.co
+full:bloodhound.spotify.com
+full:disney.my.sentry.io
+domain:ads-api.tiktok.com
+domain:ads-sg.tiktok.com
+domain:ads.tiktok.com
+domain:ads.youtube.com
+domain:insights-collector.gog.com
+domain:log-upload-os.hoyoverse.com

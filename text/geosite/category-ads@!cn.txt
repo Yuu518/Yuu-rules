@@ -1,0 +1,5 @@
+domain:ads-api.tiktok.com
+domain:ads-sg.tiktok.com
+domain:ads.tiktok.com
+domain:dt.dbankcloud.ru
+domain:htrace.wetvinfo.com

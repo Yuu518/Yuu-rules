@@ -1,0 +1,2 @@
+full:stats.wordpress.com
+full:stats.wp.com

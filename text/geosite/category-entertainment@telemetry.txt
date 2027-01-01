@@ -1,0 +1,6 @@
+full:disney.my.sentry.io
+full:sentry.ppy.sh
+domain:analytics-sg.tiktok.com
+domain:analytics.tiktok.com
+domain:insights-collector.gog.com
+domain:log-upload-os.hoyoverse.com

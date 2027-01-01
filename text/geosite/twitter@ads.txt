@@ -1,0 +1,3 @@
+full:ads-api.twitter.com
+full:o30969.ingest.us.sentry.io
+domain:ads-twitter.com
